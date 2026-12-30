@@ -1,4 +1,6 @@
 # Groww FirstStep
+
+Live link: https://groww-project-mu.vercel.app
 From first paycheck to first confident investment.
 
 Educational case-study prototype for a first paycheck. This is not an official Groww product. It does not provide investment advice or execute transactions.
